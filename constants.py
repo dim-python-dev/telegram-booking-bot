@@ -24,7 +24,7 @@ ABOUT_MESSAGE = (
 )
 
 INCORRECT_CHOICE_MESSAGE = (
-    "Please choose a service from the menu."    
+    "Please choose a service from the menu."
 )
 
 ENTER_NAME_MESSAGE = (

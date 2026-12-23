@@ -16,7 +16,7 @@ def save_booking(booking_data):
     except json.JSONDecodeError as error:
             logging.error(f"Invalid JSON format: %s", error)
             raise
-    
+
     bookings.append(booking_data)
 
     try:

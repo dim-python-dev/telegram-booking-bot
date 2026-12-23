@@ -14,7 +14,7 @@ from keyboards import services_inline_keyboard, continue_inline_keyboard
 router = Router()
 
 @router.callback_query(
-        StateFilter(Booking.waiting_for_continue), 
+        StateFilter(Booking.waiting_for_continue),
         F.data.in_({"booking:yes", "booking:no"})
 )
 async def process_continue_inline(

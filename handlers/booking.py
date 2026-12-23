@@ -12,12 +12,12 @@ from aiogram.types import (
 )
 
 from constants import (
-    ENTER_NAME_MESSAGE, 
-    ENTER_PHONE_MESSAGE, 
+    ENTER_NAME_MESSAGE,
+    ENTER_PHONE_MESSAGE,
     PHONE_ERROR_MESSAGE,
-    BOOKING_SUCCESS_MESSAGE, 
+    BOOKING_SUCCESS_MESSAGE,
     WOULD_YOU_LIKE_TO_BOOK_AGAIN_MESSAGE,
-    USERID_NOT_FOUND_MESSAGE, 
+    USERID_NOT_FOUND_MESSAGE,
     ENTER_NAME_AS_TEXT_MESSAGE
 )
 
@@ -85,7 +85,7 @@ async def process_phone(
 
 
     data = await state.get_data()
-    
+
     user = message.from_user
     if user is None:
         await message.answer(
@@ -102,8 +102,8 @@ async def process_phone(
         "status": 'new',
         "created_at": datetime.now().isoformat()
         }
-        
-    try: 
+
+    try:
         save_booking(booking_data)
 
         logger.info("Booking saved successfully.")
@@ -116,9 +116,9 @@ async def process_phone(
             "Please send your phone number later or use /cancel."
         )
         return
-    
+
     try:
-        await send_notification_to_admin(bot=bot, 
+        await send_notification_to_admin(bot=bot,
             admin_id=admin_id,
             booking_data=booking_data)
         logger.info("Admin notification sent successfully.")
