@@ -74,8 +74,8 @@ booking_bot/
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
-cd booking_bot
+git clone https://github.com/dim-python-dev/telegram-booking-bot
+cd telegram-booking-bot
 ```
 
 Replace `<repository-url>` with the actual GitHub repository URL.
