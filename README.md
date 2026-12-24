@@ -78,8 +78,6 @@ git clone https://github.com/dim-python-dev/telegram-booking-bot
 cd telegram-booking-bot
 ```
 
-Replace `<repository-url>` with the actual GitHub repository URL.
-
 ### 2. Create a virtual environment
 
 ```bash
