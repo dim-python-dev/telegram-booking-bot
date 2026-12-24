@@ -78,7 +78,8 @@ BOOKING_CANCELLED_MESSAGE = (
 )
 
 NO_ACTIVE_BOOKING_MESSAGE = (
-    "There is no active booking."
+    "There is no active booking.\n"
+    "Type /start to create a new booking."
 )
 
 BOOKING_ALREADY_SAVED_MESSAGE = (

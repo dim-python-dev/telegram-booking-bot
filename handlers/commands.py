@@ -9,7 +9,6 @@ from constants import (
     ABOUT_MESSAGE,
     BOOKING_CANCELLED_MESSAGE,
     NO_ACTIVE_BOOKING_MESSAGE,
-    CHOOSE_SERVICE_MESSAGE,
     BOOKING_ALREADY_SAVED_MESSAGE
 )
 
@@ -60,9 +59,9 @@ async def cmd_cancel(
     if current_state == Booking.waiting_for_continue.state:
         await state.clear()
         await message.answer(
-                            BOOKING_ALREADY_SAVED_MESSAGE,
-                            reply_markup=ReplyKeyboardRemove()
-                            )
+            BOOKING_ALREADY_SAVED_MESSAGE,
+            reply_markup=ReplyKeyboardRemove()
+        )
         return
 
     await state.clear()
@@ -70,9 +69,4 @@ async def cmd_cancel(
     await message.answer(
         BOOKING_CANCELLED_MESSAGE,
         reply_markup=ReplyKeyboardRemove()
-    )
-
-    await message.answer(
-        CHOOSE_SERVICE_MESSAGE,
-        reply_markup=services_inline_keyboard
     )
