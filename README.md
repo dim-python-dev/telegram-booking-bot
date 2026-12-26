@@ -43,6 +43,15 @@ development learning journey.
 - python-dotenv
 - Logging
 
+## Documentation
+
+- docs/PROJECT_OVERVIEW.md
+- docs/ARCHITECTURE.md
+- docs/BOOKING_WORKFLOW.md
+- docs/TECHNICAL_DECISIONS.md
+- docs/KNOWN_LIMITATIONS.md
+- docs/DEVELOPMENT_ROADMAP.md
+
 ## 📂 Project Structure
 
 ```text
